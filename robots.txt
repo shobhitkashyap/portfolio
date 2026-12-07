@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shobhit-kashyap.netlify.app/sitemap.xml
