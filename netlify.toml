@@ -2,7 +2,7 @@
 # repo root, so there is no build step — Netlify publishes the files as-is.
 [build]
   publish = "."
-  command = ""
+  command = "echo 'Prebuilt static site - no build step'"
 
 [[headers]]
   for = "/*"
@@ -19,10 +19,16 @@
 
 [[redirects]]
   from = "/resume"
-  to = "/Shobhit-Kumar-Kashyap-Resume.pdf"
+  to = "/shobhit-kumar-kashyap-resume.pdf"
   status = 301
 
 [[redirects]]
   from = "/cv"
-  to = "/Shobhit-Kumar-Kashyap-Resume.pdf"
+  to = "/shobhit-kumar-kashyap-resume.pdf"
   status = 301
+
+# The PDF in the repo is lowercase; pages link to the capitalized name.
+[[redirects]]
+  from = "/Shobhit-Kumar-Kashyap-Resume.pdf"
+  to = "/shobhit-kumar-kashyap-resume.pdf"
+  status = 200
