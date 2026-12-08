@@ -38,5 +38,4 @@
       io.observe(el);
     });
   })();
-
 </script><script type="module">function e(e){let[t,n]=e.split(`-`).map(Number);return{y:t,m:n}}function t(e){return{y:e.getFullYear(),m:e.getMonth()+1}}function n(n,r,i=new Date){let a=e(n),o=r===`present`?t(i):e(r),s=(o.y-a.y)*12+(o.m-a.m)+1,c=Math.floor(s/12),l=s%12,u=[];return c&&u.push(`${c} yr${c>1?`s`:``}`),l&&u.push(`${l} mo${l>1?`s`:``}`),u.join(` `)||`1 mo`}function r(n,r=new Date){let i=e(n),a=t(r);return`${Math.floor(((a.y-i.y)*12+(a.m-i.m))/12)}+ years`}document.querySelectorAll(`[data-years-since]`).forEach(e=>{e.textContent=r(e.dataset.yearsSince)}),document.querySelectorAll(`[data-duration-start]`).forEach(e=>{e.textContent=n(e.dataset.durationStart,e.dataset.durationEnd)}),document.querySelectorAll(`[data-year]`).forEach(e=>{e.textContent=String(new Date().getFullYear())});</script></body></html>
